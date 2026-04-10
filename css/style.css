@@ -1,0 +1,182 @@
+
+*{
+padding: 0;
+margin: 0;
+box-sizing:border-box;
+}
+ body {
+            font-family: 'Great Vibes', cursive;
+            background-color: #cab576; 
+            margin: 0;
+            text-align: center;
+            color: #e9c074; 
+        }
+        .bienvenida p {
+    font-size: 18px;
+    max-width: 600px;
+    margin: auto;
+    color: #d3c498;
+}
+
+        nav {
+            background-color: #1a1a1a; 
+            padding: 15px;
+            border-radius: 15px;
+            position: sticky;
+            top: 0;
+            z-index: 1; 
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            padding: 0;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #eeeaea; 
+            padding: 5px 12px;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #d4af37; 
+            color: #1a1a1a;
+        }
+
+        section {
+            height: 70vh;
+            background: url(../img/Gemini_Generated_Image_x5a2rwx5a2rwx5a2.png) center/cover no-repeat;
+            backdrop-filter: blur(8px);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 25px;
+            color: #1a1a1a;
+        }
+
+        h1 {
+            font-size: 50px;
+            color: #f3f3f2; 
+            margin-bottom: 15px;
+        }
+
+        main h2 {
+            color: #0c0c0c;
+            font-size: 30px;
+            margin: 25px 0;
+        }
+
+        .items {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 10px;
+        }
+
+        .item {
+            background: #dfc885; 
+            color: #1a1a1a;
+            padding: 18px;
+            border-radius: 15px;
+            transition: 0.3s;
+        }
+
+        .item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 0 15px rgba(212, 175, 55, 0.7); 
+        }
+
+        .item i {
+            font-size: 40px;
+            color: #d4af37;
+            margin-bottom: 10px;
+        }
+
+        .item h3 {
+            margin: 10px 0 5px 0;
+        }
+
+        .item p {
+            font-size: 16px;
+        }
+
+        .item-comentarios {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin: 20px;
+        }
+
+        .card {
+            background: #1a1a1a; 
+            color: #f5f0e1; 
+            padding: 15px;
+            border-radius: 15px;
+            transition: 0.3s;
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+
+        .card:hover {
+            transform: scale(1.02);
+            box-shadow: 0 0 10px #d4af37;
+        }
+
+        footer {
+            background-color: #1a1a1a; 
+            color: #d8c280; 
+            padding: 20px;
+        }
+
+        footer a {
+            color:#cab576;
+            text-decoration: none;
+            display: block;
+            margin: 5px 0;
+        }
+
+        footer form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 10px;
+        }
+        .menudos>a{
+    display: block;
+    
+    }
+
+    footer>.contenedor{
+          display: grid;
+         grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+         gap: 50px;
+
+    }
+
+        footer input, footer textarea, footer button {
+            padding: 10px;
+            border-radius: 10px;
+            border: none;
+        }
+
+        footer button {
+            background-color: #d4af37; 
+            color: #fcf9f9; 
+            font-family: 'Great Vibes', cursive;
+            cursor: pointer;
+        }
+
+        footer button:hover {
+            background-color: #f5f0e1; 
+            color: #d4af37;
+        }
